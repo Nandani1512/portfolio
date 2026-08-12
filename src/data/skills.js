@@ -4,22 +4,33 @@ export const skillCategories = [
     label: "Languages",
     icon: "FaCode",
     skills: [
-      { name: "Java", level: 85 },
-      { name: "JavaScript", level: 90 },
-      { name: "C", level: 70 },
-      { name: "TypeScript", level: 75 },
+      { name: "Java" },
+      { name: "JavaScript" },
+      { name: "Typescript" },
+      { name: "SQL" }
     ],
   },
   {
-    id: "web",
-    label: "Web Technologies",
+    id: "frontend",
+    label: "Frontend",
     icon: "FaGlobe",
     skills: [
-      { name: "React.js", level: 90 },
-      { name: "Node.js", level: 85 },
-      { name: "HTML5", level: 95 },
-      { name: "CSS3", level: 90 },
-      { name: "Tailwind CSS", level: 88 },
+      { name: "React.js" },
+      { name: "HTML5" },
+      { name: "CSS3" },
+      { name: "Tailwind CSS" }
+    ],
+  },
+  {
+    id: "backend",
+    label: "Backend",
+    icon: "FaServer",
+    skills: [
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "REST APIs" },
+      { name: "Firebase Authentication" },
+      { name: "Socket.io" }
     ],
   },
   {
@@ -27,9 +38,8 @@ export const skillCategories = [
     label: "Databases",
     icon: "FaDatabase",
     skills: [
-      { name: "MongoDB", level: 80 },
-      { name: "SQL", level: 75 },
-      { name: "Firebase", level: 82 },
+      { name: "MongoDB" },
+      { name: "MySQL" }
     ],
   },
   {
@@ -37,22 +47,21 @@ export const skillCategories = [
     label: "CS Core",
     icon: "FaBrain",
     skills: [
-      { name: "Data Structures & Algorithms", level: 88 },
-      { name: "Object-Oriented Programming", level: 85 },
-      { name: "Computer Networks", level: 75 },
-      { name: "DBMS", level: 78 },
-      { name: "Operating Systems", level: 72 },
+      { name: "Object Oriented Programming" },
+      { name: "DSA" },
+      { name: "DBMS" },
+      { name: "OS" }
     ],
   },
   {
-    id: "soft",
-    label: "Soft Skills",
-    icon: "FaUsers",
+    id: "tools",
+    label: "Developer Tools",
+    icon: "FaTools",
     skills: [
-      { name: "Communication", level: 90 },
-      { name: "Project Management", level: 82 },
-      { name: "Problem Solving", level: 92 },
-      { name: "Teamwork", level: 88 },
+      { name: "Git" },
+      { name: "GitHub" },
+      { name: "Vercel" },
+      { name: "VS Code" }
     ],
-  },
+  }
 ];

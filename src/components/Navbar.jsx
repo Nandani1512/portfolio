@@ -131,6 +131,18 @@ export default function Navbar() {
                 </motion.div>
               </AnimatePresence>
             </motion.button>
+            
+            {/* Resume button */}
+            <motion.a
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              href="/Nandani_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ml-3 px-4 py-2 text-sm font-medium rounded-lg bg-dark-900 dark:bg-white text-white dark:text-dark-900 shadow-sm hover:shadow-md transition-all"
+            >
+              Resume
+            </motion.a>
           </div>
 
           {/* Mobile buttons */}
